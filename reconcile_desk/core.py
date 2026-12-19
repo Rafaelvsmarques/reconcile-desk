@@ -208,7 +208,7 @@ def report_csv(rows: list[dict]) -> str:
     writer = csv.DictWriter(output, fieldnames=REPORT_HEADER)
     writer.writeheader()
     for row in rows:
-        # Amount columns are canonical decimal strings generated solely by validated Decimal.
+        # Os valores monetários são strings decimais padronizadas, geradas apenas após validação com Decimal.
         writer.writerow({key: row[key] if key in ("left_amount", "right_amount") else csv_safe(row[key]) for key in REPORT_HEADER})
     return output.getvalue()
 
