@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+report.csv
+review.csv
+reviewed.csv
+summary.json
+reviewed-summary.json
+outputs/

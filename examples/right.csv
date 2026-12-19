@@ -1,0 +1,8 @@
+transaction_id,date,currency,amount,description
+SYN-001,2026-12-18,BRL,100,Synthetic invoice payment
+SYN-002,2026-12-18,USD,25.00,Synthetic discrepancy
+SYN-004,2026-12-18,BRL,50.00,Synthetic single record
+SYN-005,2026-12-18,BRL,42.00,Synthetic right only
+SYN-006,2026-12-18,EUR,-5,Synthetic refund
+SYN-007,2026-12-19,BRL,25.00,Synthetic same amount different date
+SYN-008,2026-12-18,EUR,10.00,Synthetic same amount different currency
